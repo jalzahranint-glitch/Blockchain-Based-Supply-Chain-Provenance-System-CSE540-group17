@@ -177,6 +177,25 @@ Users can register products, retrieve product information, transfer custody, upd
 
 All write operations are subject to role-based access control.
 
+### How to Run the Web Interface
+
+Requirements:
+
+- Node.js and npm
+- MetaMask browser extension
+
+From the repository root, run:
+
+    cd Frontend
+    npm ci
+    npm run dev
+
+Open the local URL displayed in the terminal.
+
+Connect MetaMask and switch to Polygon Amoy (Chain ID: 80002).
+
+Select Find Product and enter product ID 18001 to view its details and history timeline.
+
 ### Product History Timeline
 
 The web interface includes a Product History Timeline that retrieves on-chain events from Polygon Amoy.
