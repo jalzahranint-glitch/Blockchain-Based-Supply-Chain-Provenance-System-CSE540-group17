@@ -177,6 +177,16 @@ Users can register products, retrieve product information, transfer custody, upd
 
 All write operations are subject to role-based access control.
 
+### Product History Timeline
+
+The web interface includes a Product History Timeline that retrieves on-chain events from Polygon Amoy.
+
+The timeline displays product registration, custody transfers, and status updates in chronological order, including UTC timestamps, wallet addresses, block numbers, and PolygonScan transaction links.
+
+Reading product history does not require a blockchain transaction or gas fees.
+
+The feature was successfully tested using product ID 18001. All seven events were displayed correctly before and after merging the feature into the main branch.
+
 ## 9. Testing
 We tested the smart contract locally using Remix VM and the Solidity Unit Testing plugin.
 
