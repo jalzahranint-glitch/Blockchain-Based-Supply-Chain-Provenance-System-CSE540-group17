@@ -36,7 +36,6 @@ a {
   overflow-wrap: anywhere;
 }
 
-
 /* Header and branding */
 
 .header {
@@ -93,7 +92,6 @@ a {
   flex-wrap: wrap;
 }
 
-
 /* Main content and introduction */
 
 main {
@@ -120,7 +118,6 @@ h1 {
   color: #63756d;
   line-height: 1.7;
 }
-
 
 /* Supply chain stages */
 
@@ -154,7 +151,6 @@ h1 {
   font-weight: 700;
 }
 
-
 /* Notices and feedback */
 
 .notice {
@@ -186,7 +182,6 @@ h1 {
   border-color: #cadbe9;
   color: #28577d;
 }
-
 
 /* Wallet and contract connection */
 
@@ -221,7 +216,6 @@ h1 {
   padding: 11px 14px;
   font-weight: 600;
 }
-
 
 /* Workspace and navigation */
 
@@ -274,7 +268,6 @@ h1 {
 h2 {
   margin: 0 0 10px;
 }
-
 
 /* Forms and inputs */
 
@@ -333,7 +326,6 @@ summary:focus-visible {
   line-height: 1.65;
 }
 
-
 /* Footer */
 
 footer {
@@ -342,7 +334,6 @@ footer {
   text-align: center;
   font-size: 12px;
 }
-
 
 /* Product results */
 
@@ -384,7 +375,6 @@ dd {
   line-height: 1.6;
 }
 
-
 /* Expandable sections */
 
 details {
@@ -402,7 +392,6 @@ details p {
   font-size: 13px;
   line-height: 1.6;
 }
-
 
 /* Mobile layout */
 
@@ -450,4 +439,67 @@ details p {
   .address {
     font-size: 12px;
   }
+}
+
+/* Product history timeline */
+
+.product-history {
+  margin-top: 30px;
+  padding-top: 24px;
+  border-top: 1px solid #dfe8e2;
+}
+
+.product-history h3 {
+  margin: 0;
+}
+
+.history-timeline {
+  list-style: none;
+  padding: 0 0 0 20px;
+  margin: 24px 0 0 7px;
+  border-left: 2px solid #c8dfd2;
+}
+
+.history-event {
+  position: relative;
+  padding: 0 0 28px 10px;
+}
+
+.history-event:last-child {
+  padding-bottom: 0;
+}
+
+.history-event::before {
+  content: '';
+  position: absolute;
+  left: -27px;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #176b51;
+  box-shadow: 0 0 0 4px #e7f3ec;
+}
+
+.history-event h4 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.history-event time {
+  font-size: 12px;
+  color: #52665c;
+}
+
+.history-event dl {
+  margin: 12px 0;
+}
+
+.history-event dt {
+  margin-top: 10px;
+}
+
+.history-receipt {
+  font-size: 13px;
+  font-weight: 600;
 }
